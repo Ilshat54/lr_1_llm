@@ -1,0 +1,7 @@
+pdfplumber
+pymorphy3
+scikit-learn
+matplotlib
+wordcloud
+pandas
+requests
